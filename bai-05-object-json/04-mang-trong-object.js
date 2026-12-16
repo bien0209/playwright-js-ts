@@ -22,3 +22,4 @@ console.log(testCase.tags.includes('@Smoke'));
 // Thêm phần tử vào mảng nằm trong Object
 testCase.tags.push('@Regression');
 console.log(testCase.tags);
+console.log(testCase.id)
