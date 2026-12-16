@@ -31,6 +31,7 @@ console.log(pageTitle);
 let firstName = 'Anh';
 let lastName = 'Tester';
 let fullName = `${firstName}     ${lastName}`;
+console.log("==========")
 
 console.log("Họ và Tên: " + firstName);
 console.log(`Họ và Tên: ${firstName} ${lastName}`);
