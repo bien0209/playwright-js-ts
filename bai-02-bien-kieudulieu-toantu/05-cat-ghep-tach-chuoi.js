@@ -6,8 +6,8 @@ let fullName = `${firstName}     ${lastName}`;
 console.log("Họ và Tên: " + firstName);
 console.log(`Họ và Tên: ${firstName} ${lastName}`);
 
-let number = 3000;
-let numberString = 2000;
+let number = "3000";
+let numberString = "2000";
 console.log(number + numberString); // 30002000
 
 console.log(fullName);

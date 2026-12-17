@@ -16,9 +16,9 @@ console.log(actualTotal === expectedTotal);
 
 // Số lần thử lại và thời gian chờ thay đổi trong lúc chạy
 let retryCount = 0;
-retryCount += 1;
+retryCount += 1; 
 retryCount++;
-console.log(retryCount);
+console.log(` số lên retry ${retryCount}`); 
 
 let timeout = 5000;
 timeout *= 2;

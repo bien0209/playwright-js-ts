@@ -30,8 +30,8 @@ if (diemTB >= 8) {
 
 const headerText = "Please Login"; //Ngày hôm sau nó được lấy từ Playwright automation
 
-if (headerText === "Login") {
-  console.log("Đã đến trang đăng nhập"); //Passed
+if (headerText.includes("Login")) {
+  console.log("Đã đến trang đăng nhập");  // Passed 
 } else {
   console.log("Chưa đến trang đăng nhập"); //Failed
 }
